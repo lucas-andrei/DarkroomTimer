@@ -62,8 +62,8 @@ C++
 
 ## Third-Party Libraries
 
-- **TM1638** – External library used for interfacing
-  with the TM1638 display module.
-  Original implementation by its respective author.
-
+- **TM1638 Library** – External library used for
+  interfacing with the TM1638 display module.
+- **Adafruit Libraries** – External libraries used
+  for hardware interfacing and peripheral functionality.
 Developed as a team project using Arduino Mega and C++.
