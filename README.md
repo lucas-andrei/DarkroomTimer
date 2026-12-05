@@ -60,4 +60,10 @@ Arduino Mega
 Programming Language
 C++
 
+## Third-Party Libraries
+
+- **TM1638** – External library used for interfacing
+  with the TM1638 display module.
+  Original implementation by its respective author.
+
 Developed as a team project using Arduino Mega and C++.
